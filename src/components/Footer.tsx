@@ -105,25 +105,6 @@ export function Footer() {
                 – 8:30 PM
               </p>
             </div>
-
-            <div className="flex flex-wrap gap-2.5 pt-1">
-              <a
-                href="https://wa.me/919010600096?text=Hello%20DEFENZA%20Doors%20%26%20Windows%2C%20I%20would%20like%20to%20enquire%20about%20your%20collections."
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center bg-[#16A34A] px-4 py-2 text-[10.5px] font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-[#15803D]"
-              >
-                WhatsApp
-              </a>
-              <a
-                href="https://maps.app.goo.gl/WZZrL1g6a6F5aFPK6"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center border border-white/20 px-4 py-2 text-[10.5px] font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:border-white/50"
-              >
-                Directions
-              </a>
-            </div>
           </div>
         </div>
       </div>
