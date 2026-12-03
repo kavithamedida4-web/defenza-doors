@@ -5,8 +5,6 @@ import { useState, FormEvent } from "react";
 const VIRTUAL_TOUR_EMBED =
   "https://www.google.com/maps/embed?pb=!4v1796122906664!6m8!1m7!1sCAoSHENJQUJJaERLemQwN0FlV1lwUDNsYnBOT1plSm8.!2m2!1d17.44051911724032!2d78.36347201229749!3f328.0119354561938!4f26.47786630416573!5f0.7820865974627469";
 
-const GOOGLE_MAPS_LINK = "https://maps.app.goo.gl/WZZrL1g6a6F5aFPK6";
-
 export function ContactMapSection() {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
@@ -133,15 +131,6 @@ export function ContactMapSection() {
                   </button>
                 </form>
               )}
-
-              <a
-                href={GOOGLE_MAPS_LINK}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-3 flex h-[44px] w-full items-center justify-center border border-white/20 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#EAE4DD] transition-colors hover:border-white/50 hover:text-white"
-              >
-                OPEN DIRECTIONS IN GOOGLE MAPS
-              </a>
             </div>
           </div>
 
