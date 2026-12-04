@@ -14,8 +14,8 @@ export function AboutSection() {
               {/* Main Architectural Image */}
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-white/10 bg-[#1a1516]">
                 <Image
-                  src="/about/door-showcase-main.png"
-                  alt="DEFENZA showroom display of matte black-bronze and walnut steel security doors"
+                  src="/products/showroom-corridor.webp"
+                  alt="DEFENZA Gachibowli showroom display corridor of Kinza and Fusim steel doors"
                   fill
                   sizes="(max-width: 1024px) 100vw, 540px"
                   className="object-cover object-center brightness-105"
@@ -25,11 +25,11 @@ export function AboutSection() {
               {/* Overlapping Inset Image */}
               <div className="absolute bottom-0 right-0 w-[165px] sm:w-[205px] aspect-square overflow-hidden rounded-xl border-[5px] border-[#140f10] bg-[#1e1a1b] ring-1 ring-white/20">
                 <Image
-                  src="/about/steel-window-inset.png"
-                  alt="Matte charcoal steel casement window at DEFENZA Gachibowli Showroom"
+                  src="/catalog/window-teak-grille.jpg"
+                  alt="Teak-finish steel security window with horizontal grille bars at DEFENZA Gachibowli Showroom"
                   fill
                   sizes="205px"
-                  className="object-cover object-center brightness-125 contrast-110"
+                  className="object-cover object-center brightness-110 contrast-105"
                 />
               </div>
             </div>

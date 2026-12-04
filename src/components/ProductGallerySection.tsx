@@ -7,6 +7,7 @@ type GalleryFilter =
   | "ALL"
   | "KINZA STEEL"
   | "FUSIM STEEL"
+  | "KINZA FRP"
   | "STEEL WINDOWS"
   | "SHOWROOM";
 
@@ -14,6 +15,7 @@ const FILTER_TABS: GalleryFilter[] = [
   "ALL",
   "KINZA STEEL",
   "FUSIM STEEL",
+  "KINZA FRP",
   "STEEL WINDOWS",
   "SHOWROOM",
 ];
@@ -24,104 +26,78 @@ interface GalleryDoor {
   alt: string;
   badge: string;
   category: Exclude<GalleryFilter, "ALL">;
+  fit?: "cover" | "contain";
 }
 
 const GALLERY_DOORS: GalleryDoor[] = [
   {
-    id: "kinza-gold",
-    src: "/products/gallery-kinza-gold.png",
-    alt: "KINZA Steel Door matte black and champagne-gold geometric double door",
-    badge: "KINZA STEEL DOOR",
+    id: "kinza-rich",
+    src: "/catalog/kinza-rich.webp",
+    alt: "Kinza Rich Steel Door",
+    badge: "KINZA RICH",
     category: "KINZA STEEL",
   },
   {
-    id: "kinza-copper",
-    src: "/products/gallery-kinza-copper.png",
-    alt: "KINZA Steel Door antique copper and dark bronze mandala double door",
-    badge: "KINZA STEEL DOOR",
+    id: "kinza-shalom",
+    src: "/catalog/kinza-shalom.webp",
+    alt: "Kinza Shalom Steel Door",
+    badge: "KINZA SHALOM",
     category: "KINZA STEEL",
   },
   {
-    id: "kinza-walnut-smart",
-    src: "/products/gallery-kinza-walnut-smart.png",
-    alt: "KINZA Steel Door matte black with warm walnut center and digital smart handle",
-    badge: "KINZA STEEL DOOR",
+    id: "kinza-wa",
+    src: "/catalog/kinza-wa.webp",
+    alt: "Kinza Mesh Grille Steel Door",
+    badge: "KINZA MESH GRILLE",
     category: "KINZA STEEL",
   },
   {
-    id: "kinza-slate",
-    src: "/products/gallery-kinza-slate.png",
-    alt: "KINZA Steel Door slate-grey with vertical frosted glass vision strip",
-    badge: "KINZA STEEL DOOR",
-    category: "KINZA STEEL",
-  },
-  {
-    id: "fusim-mahogany",
-    src: "/products/gallery-fusim-mahogany.png",
-    alt: "FUSIM Steel Door mahogany-teak wood-finish double entrance door",
-    badge: "FUSIM STEEL DOOR",
+    id: "fusim-opal",
+    src: "/catalog/fusim-opal.webp",
+    alt: "Fusim Opal Steel Door",
+    badge: "FUSIM OPAL",
     category: "FUSIM STEEL",
   },
   {
-    id: "fusim-mother-son",
-    src: "/products/fusim-gallery-door.png",
-    alt: "FUSIM Steel Door espresso-bronze horizontal-slatted Mother-Son door",
-    badge: "FUSIM STEEL DOOR",
-    category: "FUSIM STEEL",
+    id: "frp-harmony",
+    src: "/catalog/frp-harmony.webp",
+    alt: "Kinza FRP Harmony Door",
+    badge: "FRP HARMONY",
+    category: "KINZA FRP",
   },
   {
-    id: "fusim-silver",
-    src: "/products/gallery-fusim-silver.png",
-    alt: "FUSIM Steel Door brushed champagne-silver and charcoal horizontal-grooved door",
-    badge: "FUSIM STEEL DOOR",
-    category: "FUSIM STEEL",
+    id: "frp-galaxy",
+    src: "/catalog/frp-galaxy.webp",
+    alt: "Kinza FRP Galaxy Door",
+    badge: "FRP GALAXY",
+    category: "KINZA FRP",
   },
   {
-    id: "fusim-teak-grille",
-    src: "/products/gallery-fusim-teak-grille.png",
-    alt: "FUSIM Steel Door golden-teak wood-grain with matte-black geometric grille sidelight",
-    badge: "FUSIM STEEL DOOR",
-    category: "FUSIM STEEL",
-  },
-  {
-    id: "steel-windows-gallery",
-    src: "/products/steel-windows.png",
-    alt: "DEFENZA architectural matte charcoal steel casement window",
-    badge: "STEEL WINDOWS",
+    id: "window-louver-2panel",
+    src: "/catalog/window-louver-2panel.jpg",
+    alt: "Kinza 2-panel wood-finish steel window with lower ventilation louvers and grilles",
+    badge: "LOUVERED WINDOW",
     category: "STEEL WINDOWS",
   },
   {
-    id: "window-arched",
-    src: "/products/gallery-window-arched.png",
-    alt: "DEFENZA arched-top matte black architectural steel window",
-    badge: "STEEL WINDOWS",
+    id: "window-louver-4panel",
+    src: "/catalog/window-louver-4panel.jpg",
+    alt: "Kinza 4-panel wood-finish steel casement window with louvers and security mesh",
+    badge: "4-PANEL LOUVER WINDOW",
     category: "STEEL WINDOWS",
+    fit: "contain",
   },
   {
-    id: "window-sliding",
-    src: "/products/gallery-window-sliding.png",
-    alt: "DEFENZA bronze-black slimline sliding steel window",
-    badge: "STEEL WINDOWS",
-    category: "STEEL WINDOWS",
-  },
-  {
-    id: "window-security",
-    src: "/products/gallery-window-security.png",
-    alt: "DEFENZA dark charcoal steel casement window with horizontal security bars",
-    badge: "STEEL WINDOWS",
+    id: "window-teak-casement",
+    src: "/catalog/window-teak-casement.jpg",
+    alt: "Kinza tall teak-finish 2-panel steel casement window with security bars",
+    badge: "TEAK CASEMENT WINDOW",
     category: "STEEL WINDOWS",
   },
   {
     id: "showroom-featured-door",
     src: "/products/showroom-featured-door.webp",
     alt: "DEFENZA Gachibowli showroom featured steel entrance door",
-    badge: "SHOWROOM DISPLAY",
-    category: "SHOWROOM",
-  },
-  {
-    id: "showroom-corridor",
-    src: "/products/showroom-corridor.webp",
-    alt: "DEFENZA Gachibowli showroom door display corridor",
     badge: "SHOWROOM DISPLAY",
     category: "SHOWROOM",
   },
@@ -199,7 +175,11 @@ export function ProductGallerySection() {
                 fill
                 sizes="(max-width: 768px) 50vw, 275px"
                 loading="lazy"
-                className="object-cover object-center brightness-110 contrast-105 saturate-110 transition-transform duration-500 group-hover:scale-[1.04]"
+                className={`${
+                  door.fit === "contain"
+                    ? "object-contain bg-white p-2"
+                    : "object-cover object-center"
+                } brightness-105 contrast-105 transition-transform duration-500 group-hover:scale-[1.04]`}
               />
             </button>
           ))}
@@ -233,8 +213,16 @@ export function ProductGallerySection() {
                 alt={selectedDoor.alt}
                 fill
                 sizes="460px"
-                className="object-contain brightness-110 contrast-105 saturate-110"
+                className="object-contain brightness-105 contrast-105"
               />
+            </div>
+            <div className="mt-3 flex items-center justify-between gap-3">
+              <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-white">
+                {selectedDoor.badge}
+              </p>
+              <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#C8373B]">
+                {selectedDoor.category}
+              </span>
             </div>
           </div>
         </div>

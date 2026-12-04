@@ -11,18 +11,43 @@ interface DoorSlide {
 
 const DOOR_SLIDES: DoorSlide[] = [
   {
-    src: "/doors/kinza-hero-door.png",
-    alt: "KINZA luxury double-leaf charcoal and copper-bronze geometric steel door",
+    src: "/catalog/kinza-sonet.webp",
+    alt: "KINZA Sonet luxury charcoal and copper-bronze geometric double steel door",
     label: "KINZA STEEL DOOR",
   },
   {
-    src: "/doors/fusim-hero-door.png",
-    alt: "FUSIM luxury charcoal vertical-fluted double steel door",
+    src: "/catalog/fusim-zeno.webp",
+    alt: "FUSIM Zeno walnut and charcoal double steel entrance door",
     label: "FUSIM STEEL DOOR",
   },
   {
-    src: "/doors/walnut-hero-door-v2.png",
-    alt: "KINZA walnut wood-finish steel security door",
+    src: "/catalog/kinza-retro.webp",
+    alt: "KINZA Retro golden teak wood-finish steel security door",
+    label: "KINZA STEEL DOOR",
+  },
+  {
+    src: "/catalog/kinza-crysta.webp",
+    alt: "KINZA Crysta matte charcoal and bronze geometric double steel door",
+    label: "KINZA STEEL DOOR",
+  },
+  {
+    src: "/catalog/fusim-helen-gold.webp",
+    alt: "FUSIM Helen Gold dark rosewood mother-and-son steel door with side grille",
+    label: "FUSIM STEEL DOOR",
+  },
+  {
+    src: "/catalog/kinza-foster.webp",
+    alt: "KINZA Foster mahogany wood-grain double steel security door",
+    label: "KINZA STEEL DOOR",
+  },
+  {
+    src: "/catalog/fusim-odox.webp",
+    alt: "FUSIM Odox rustic pine wood-finish double steel door",
+    label: "FUSIM STEEL DOOR",
+  },
+  {
+    src: "/catalog/kinza-royal-ka.webp",
+    alt: "KINZA Royal walnut mother-and-son steel entrance door",
     label: "KINZA STEEL DOOR",
   },
 ];
